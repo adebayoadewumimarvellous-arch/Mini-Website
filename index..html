@@ -1,0 +1,167 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Optimum Success International School</title>
+  <style>
+    :root { --primary:#1e4f8a; --secondary:#f3f6ff; --accent:#ff8a3d; --text:#1f2a44; --muted:#5f6d7a; }
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:#f8fbff; color:#1f2a44; line-height:1.5; }
+    .container { width: min(1100px, 92%); margin: 0 auto; }
+    header { background: white; border-bottom: 1px solid #e7edf4; position:sticky; top:0; z-index:10; }
+    .nav-row { display:flex; align-items:center; justify-content:space-between; padding: 0.9rem 0; }
+    .brand { font-weight:800; color:var(--primary); letter-spacing:0.4px; font-size:1.2rem; }
+    nav ul { list-style:none; display:flex; gap:1rem; }
+    nav a { text-decoration:none; color:#2d405b; font-weight:500; }
+    .hero { background: linear-gradient(135deg, #2b5dbb 0%, #3881f4 100%); color:white; padding:3rem 0; border-radius:0 0 18px 18px; margin-bottom:1rem; }
+    .hero-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; align-items:center; }
+    .hero h1 { font-size:2rem; margin-bottom:0.8rem; }
+    .hero p { color:#e9f0ff; margin-bottom:1.1rem; max-width:42ch; }
+    .btn { background:var(--accent); color:white; border:none; border-radius:10px; padding:0.65rem 1rem; font-weight:600; cursor:pointer; text-decoration:none; display:inline-block; }
+    section { padding:2rem 0; }
+    h2 { color:var(--primary); margin-bottom:0.6rem; }
+    .card-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:1rem; }
+    .card { background:white; border-radius:12px; border:1px solid #ecf0f8; padding:1rem; box-shadow: 0 4px 12px rgba(20,41,81,.05); }
+    .card h3 { margin-top:0; margin-bottom:0.4rem; font-size:1rem; }
+    .card p { color:#59627a; font-size:.94rem; }
+    .features { display:grid; grid-template-columns:1fr 1fr 1fr; gap:1rem; }
+    .feature { background:#fff; border-radius:14px; border:1px solid #edf1f7; padding:1rem; }
+    .feature h4 { margin:0.2rem 0 0.4rem; color:#1e4f8a; }
+    .footer { background:#102040; color:#dbe4ff; padding:1rem 0; text-align:center; font-size:.95rem; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+    .menu-btn {
+      display:none;
+      border:none;
+      background:transparent;
+      color:#1e4f8a;
+      font-size:1.2rem;
+      cursor:pointer;
+      padding:0.3rem 0.5rem;
+    }
+    .mobile-menu { display:none; background:#fff; border:1px solid #e5eaf4; border-radius:10px; margin-top:0.5rem; padding:0.8rem; box-shadow:0 8px 20px rgba(0,0,0,.08); }
+    .mobile-menu ul { list-style:none; display:flex; flex-direction:column; gap:0.4rem; margin:0; padding:0; }
+    .mobile-menu a { text-decoration:none; color:#1e3d6b; font-weight:500; }
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns:1fr; }
+      nav.desktop-menu { display:none; }
+      .menu-btn { display:inline-flex; align-items:center; gap:.2rem; }
+      .features { grid-template-columns:1fr; }
+      .contact-grid { grid-template-columns:1fr; }
+      .mobile-menu { display:none; }
+      .mobile-menu.open { display:block; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-row">
+      <div class="brand">Optimum Success International School</div>
+      <nav class="desktop-menu">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰ </button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p style="font-weight:700; letter-spacing:1.2px; text-transform:uppercase; font-size:.74rem;">A place to learn, grow, and lead</p>
+        <h1>Welcome to Greenfield Academy</h1>
+        <p>We offer inclusive K–12 education with project-based learning, innovation labs, and strong community support to prepare every child for success.</p>
+        <a class="btn" href="#admissions">Apply Today</a>
+      </div>
+      <div>
+        <div style="background:#fff; padding:1rem; border-radius:14px; box-shadow:0 12px 30px rgba(0,0,0,.12); color:#0f2a5f;">
+          <h3>Latest News</h3>
+          <ul style="margin-left:1rem; color:#3f4f6b;">
+            <li>Science Fair winners announced</li>
+            <li>New STEAM Lab now open</li>
+            <li>Open House: Saturday, April 5</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="container">
+    <h2>About Our School</h2>
+    <p style="max-width:800px; color:#3b4e6d;">Greenfield Academy is a modern school dedicated to academic excellence, social responsibility, and leadership. Our teachers are experienced, our classrooms are safe, and our curriculum blends core academics with arts, sports, and technology.</p>
+    <div class="features" style="margin-top:1rem;">
+      <div class="feature"><h4>Vision</h4><p>Empower students to become compassionate global citizens.</p></div>
+      <div class="feature"><h4>Mission</h4><p>Deliver curriculum, creativity, and character-building in a supportive environment.</p></div>
+      <div class="feature"><h4>Values</h4><p>Respect, curiosity, integrity, collaboration, and excellence.</p></div>
+    </div>
+  </section>
+
+  <section id="programs" class="container">
+    <h2>Our Programs</h2>
+    <div class="card-grid">
+      <article class="card"><h3>Early Years</h3><p>Foundational learning for kindergarten and early grade school with play-based literacy, math, and social development.</p></article>
+      <article class="card"><h3>Middle School</h3><p>Hands-on science, arts, digital projects, and leadership clubs that build confidence and critical thinking.</p></article>
+      <article class="card"><h3>High School</h3><p>Rigorous courses, college prep, internships, and career pathways in technology, culture, and civic engagement.</p></article>
+    </div>
+  </section>
+
+  <section id="admissions" class="container">
+    <h2>Admissions</h2>
+    <p style="color:#3b4e6d;">Admissions are open for the 2026 academic year. Join us for a campus tour and meet our leadership team. We welcome students from all backgrounds.</p>
+    <div class="card-grid">
+      <article class="card"><h3>How to Apply</h3><p>Complete the online application form, submit transcripts, and attend a short family interview.</p></article>
+      <article class="card"><h3>Tuition & Financial Aid</h3><p>Competitive tuition with scholarship support and flexible payment plans for qualifying families.</p></article>
+      <article class="card"><h3>School Tour</h3><p>Book a tour to see our classrooms, labs, and sports facilities. Tours are offered weekdays at 9:00 and 2:30.</p></article>
+    </div>
+  </section>
+   <!--Contact Section-->
+  <section id="contact" class="container">
+    <h2>Contact Us</h2>
+    <div class="contact-grid">
+      <div class="card"><h3>Greenfield Academy</h3><p>123 Maple Avenue, Cityville</p><p>Phone: (555) 123-7890</p><p>Email: office@greenfieldacademy.edu</p></div>
+      <div class="card">
+        <h3>Office Hours</h3>
+        <p>Monday: 8:00 AM – 4:30 PM</p>
+        <p>Tuesday: 8:00 AM – 4:30 PM</p>
+        <p>Wednesday: 8:00 AM – 4:30 PM</p>
+        <p>Thursday: 8:00 AM – 4:30 PM</p>
+        <p>Friday: 8:00 AM – 4:30 PM</p>
+        <p>Saturday: Open by appointment</p>
+    </div>
+    </div>
+    <div>
+        <h3>Send Us a Message</h3>
+        <form style="display:flex; flex-direction:column; justify-content: center; gap:0.8rem; max-width:400px;">
+          <input type="text" placeholder="Your Name" style="padding:0.5rem; border-radius:8px; border:1px solid #d1d9e6;" required />
+          <input type="email" placeholder="Your Email" style="padding:0.5rem; border-radius:8px; border:1px solid #d1d9e6;" required />
+          <textarea placeholder="Your Message" rows="4" style="padding:0.5rem; border-radius:8px; border:1px solid #d1d9e6;" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">© 2026 Greenfield Academy. Designed for students, families, and the community.</div>
+  </footer>
+</body>
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+    menuBtn.textContent = mobileMenu.classList.contains('open') ? '✕ Close' : '☰';
+  });
+</script>
+</html>
